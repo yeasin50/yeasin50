@@ -4,16 +4,17 @@ Md. Yeasin Sheikh | Flutter Developer
 
 A limited lifespan trying to provide some value. Passionate Flutter developer since 2019,
 working as a freelancer and in remote positions to contribute my skills and focus on growth.
-Currently working with Dart and exploring Go, with plans to dive into Rust in the future.
+Currently working with Flutter and Golang, along with the necessary stacks to build solutions, 
+with plans to dive into low-level system design in the future.
 
 </details>
 Interests
 > Life | Reading | Thinking | Exploring | Coding
 
-### I'm a Son, Programmer, focused on Flutter & GoLang
+### I'm a Son, Developer, focused on Flutter & GoLang
 
 &nbsp;&nbsp;&nbsp; 🌱 I learn whatever solves my problems.   
-&nbsp;&nbsp;&nbsp; 🛠 &nbsp;`Flutter` Developer, building SaaS and playing with Linux.  
+&nbsp;&nbsp;&nbsp; 🛠 &nbsp;`Flutter` Developer, building solutions and creating educational content.   
 &nbsp;&nbsp;&nbsp; 🔭 looking for knowledge to grab  
 &nbsp;&nbsp;&nbsp; 🎯 Learn, Contribute and Grow  
 
